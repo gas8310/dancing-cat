@@ -1,0 +1,90 @@
+<svg viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg">
+  <!-- Body -->
+  <ellipse cx="100" cy="130" rx="40" ry="50" fill="#FF8C42" />
+
+  <!-- Head -->
+  <circle cx="100" cy="60" r="40" fill="#FF8C42" />
+
+  <!-- Left Ear -->
+  <path d="M 70 20 L 60 0 L 75 25 Z" fill="#FF8C42" />
+
+  <!-- Right Ear -->
+  <path d="M 130 20 L 140 0 L 125 25 Z" fill="#FF8C42" />
+
+  <!-- Inner Left Ear -->
+  <path d="M 68 22 L 64 8 L 72 24 Z" fill="#FFB3A3" />
+
+  <!-- Inner Right Ear -->
+  <path d="M 132 22 L 136 8 L 128 24 Z" fill="#FFB3A3" />
+
+  <!-- Left Eye White -->
+  <circle cx="82" cy="50" r="8" fill="white" />
+
+  <!-- Right Eye White -->
+  <circle cx="118" cy="50" r="8" fill="white" />
+
+  <!-- Left Pupil -->
+  <circle cx="82" cy="50" r="5" fill="black" />
+
+  <!-- Right Pupil -->
+  <circle cx="118" cy="50" r="5" fill="black" />
+
+  <!-- Left Eye Shine -->
+  <circle cx="80" cy="48" r="2" fill="white" />
+
+  <!-- Right Eye Shine -->
+  <circle cx="116" cy="48" r="2" fill="white" />
+
+  <!-- Nose -->
+  <path d="M 100 65 L 96 72 L 104 72 Z" fill="#FF69B4" />
+
+  <!-- Mouth -->
+  <path d="M 100 72 Q 95 80 90 78" stroke="black" stroke-width="2" fill="none" stroke-linecap="round" />
+  <path d="M 100 72 Q 105 80 110 78" stroke="black" stroke-width="2" fill="none" stroke-linecap="round" />
+
+  <!-- Left Whisker 1 -->
+  <line x1="60" y1="58" x2="40" y2="55" stroke="black" stroke-width="1.5" stroke-linecap="round" />
+
+  <!-- Left Whisker 2 -->
+  <line x1="60" y1="65" x2="40" y2="65" stroke="black" stroke-width="1.5" stroke-linecap="round" />
+
+  <!-- Left Whisker 3 -->
+  <line x1="60" y1="72" x2="40" y2="75" stroke="black" stroke-width="1.5" stroke-linecap="round" />
+
+  <!-- Right Whisker 1 -->
+  <line x1="140" y1="58" x2="160" y2="55" stroke="black" stroke-width="1.5" stroke-linecap="round" />
+
+  <!-- Right Whisker 2 -->
+  <line x1="140" y1="65" x2="160" y2="65" stroke="black" stroke-width="1.5" stroke-linecap="round" />
+
+  <!-- Right Whisker 3 -->
+  <line x1="140" y1="72" x2="160" y2="75" stroke="black" stroke-width="1.5" stroke-linecap="round" />
+
+  <!-- Tail (curved path) -->
+  <path d="M 130 150 Q 150 120 155 80 Q 158 50 145 30"
+        stroke="#FF8C42" stroke-width="12" fill="none" stroke-linecap="round" />
+
+  <!-- Front Left Leg -->
+  <rect x="80" y="170" width="12" height="25" fill="#FF8C42" rx="6" />
+
+  <!-- Front Right Leg -->
+  <rect x="108" y="170" width="12" height="25" fill="#FF8C42" rx="6" />
+
+  <!-- Back Left Leg (partially hidden) -->
+  <rect x="65" y="175" width="10" height="20" fill="#FF8C42" rx="5" opacity="0.7" />
+
+  <!-- Back Right Leg (partially hidden) -->
+  <rect x="125" y="175" width="10" height="20" fill="#FF8C42" rx="5" opacity="0.7" />
+
+  <!-- Left Paw -->
+  <ellipse cx="86" cy="195" rx="8" ry="6" fill="#FF8C42" />
+
+  <!-- Right Paw -->
+  <ellipse cx="114" cy="195" rx="8" ry="6" fill="#FF8C42" />
+
+  <!-- Left Paw Pad -->
+  <circle cx="86" cy="195" r="3" fill="#FFB3A3" />
+
+  <!-- Right Paw Pad -->
+  <circle cx="114" cy="195" r="3" fill="#FFB3A3" />
+</svg>
